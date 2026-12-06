@@ -211,8 +211,12 @@
   .card h3{font-size:19.5px;font-weight:700;letter-spacing:-.01em;margin:8px 0 8px;line-height:1.3}
   .card p{margin:0;color:var(--ink-2);font-size:15.3px;flex:1}
   .card .tags{margin-top:16px}
-  .card .card-link{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px;font-weight:700}
+  .card .card-link{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14.2px;font-weight:700;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px}
   .card .card-link a{display:inline-flex;align-items:center;gap:6px;min-height:36px}
+  .card .card-link a.showcase-cta{padding:6px 12px;border-radius:8px;background:var(--accent-soft);color:var(--accent-ink);border:1px solid var(--line-strong)}
+  .card .card-link a.showcase-cta:hover{background:var(--accent);color:#fff;border-color:var(--accent);text-decoration:none}
+  .card .card-link a.gh-cta{color:var(--ink-2);font-weight:600}
+  .card .card-link a.gh-cta:hover{color:var(--accent)}
   .oss{
     margin-top:18px;border:1px solid var(--line-strong);border-radius:var(--radius);
     background:var(--bg-soft);padding:26px 28px;
@@ -396,7 +400,7 @@
         </h1>
         <p class="hero-sub">
           I design and build production systems — <strong>business websites and full-stack apps with admin dashboards</strong>,
-          <strong>cloud backends on AWS &amp; Azure</strong>,
+          <strong>cloud backends on AWS, Azure &amp; GCP</strong>,
           <strong>AI chatbots that answer from your own documents</strong>, and
           <strong>automations that remove repetitive manual work</strong>. Not everything needs AI —
           I’ll recommend the simplest build that solves the problem. Senior-level
@@ -411,7 +415,7 @@
           <span><b>Based in</b> Sydney, Australia</span>
           <span><b>Works</b> Australia-wide &amp; remote worldwide</span>
           <span><b>Languages</b> English · 中文</span>
-          <span class="mono">React · FastAPI · AWS · Azure</span>
+          <span class="mono">React · FastAPI · AWS · Azure · GCP</span>
         </div>
       </div>
 
@@ -681,56 +685,97 @@
         <button class="chip" type="button" data-filter="ai" aria-pressed="false">AI &amp; RAG</button>
         <button class="chip" type="button" data-filter="cloud" aria-pressed="false">Cloud &amp; APIs</button>
         <button class="chip" type="button" data-filter="backend" aria-pressed="false">Backend craft</button>
+        <button class="chip" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
         <button class="chip" type="button" data-filter="devops" aria-pressed="false">DevOps</button>
       </div>
 
       <div class="work-grid" id="workGrid">
         <article class="card reveal" data-cat="ai">
-          <span class="kind">AI · RAG</span>
-          <h3>Medical AI Assistant — RAG with evaluation</h3>
-          <p>A retrieval-augmented assistant over medical documents, built with a proper evaluation harness: a golden test set, measured answer quality, and a documented method for catching wrong or unsupported answers before they reach a user.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Evaluation</span><span class="tag">Azure + AWS</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/AI-Apps-Collection" target="_blank" rel="noopener">View AI Apps Collection on GitHub ↗</a></div>
+          <span class="kind">AI · RAG &amp; Evaluation</span>
+          <h3>AI Apps Collection — Live RAG, Agents &amp; Speech</h3>
+          <p>Interactive retrieval-augmented assistants (Medical, Physio Clinic, Sydney Real Estate, and Cafe Allergy-Safe Menu RAG), golden-set evaluation metrics, CrewAI agent orchestration, and Azure Speech workflows.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Evaluation</span><span class="tag">CrewAI</span><span class="tag">Azure + AWS</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/AI-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/AI-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
         </article>
 
         <article class="card reveal" data-cat="cloud ai">
           <span class="kind">Cloud · Azure</span>
-          <h3>Async User Register API — Azure Functions</h3>
-          <p>A serverless registration API in Python on Azure Functions, backed by Cosmos DB and Service Bus. Asynchronous by design, so sign-ups stay fast and spikes don’t take the endpoint down.</p>
+          <h3>Azure Apps Collection — Serverless Functions &amp; Cosmos DB</h3>
+          <p>Event-driven Azure Functions in Python backed by Cosmos DB, Service Bus queues, Blob image thumbnails, and Sydney clinic ACS SMS reminders — visualised with live cloud architecture &amp; Client-side canvas/SMS simulators.</p>
           <div class="tags"><span class="tag">Azure Functions</span><span class="tag">Python</span><span class="tag">Cosmos DB</span><span class="tag">Service Bus</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/Azure-Apps-Collection" target="_blank" rel="noopener">View Azure Apps Collection on GitHub ↗</a></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/Azure-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Azure-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
         </article>
 
         <article class="card reveal" data-cat="cloud">
           <span class="kind">Cloud · AWS</span>
-          <h3>Async Register API — idempotency &amp; dead-letter queue</h3>
-          <p>The AWS counterpart: an asynchronous registration service hardened for real-world retries — idempotency keys stop duplicate sign-ups, and a dead-letter queue captures failures for inspection instead of losing them.</p>
-          <div class="tags"><span class="tag">AWS</span><span class="tag">Async APIs</span><span class="tag">Idempotency</span><span class="tag">DLQ</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/AWS-Apps-Collection" target="_blank" rel="noopener">View AWS Apps Collection on GitHub ↗</a></div>
+          <h3>AWS Apps Collection — Idempotent Register API &amp; SigV4</h3>
+          <p>Serverless AWS async registration (API Gateway → SQS → Lambda → DynamoDB + SNS + DLQ) and presigned S3 image upload policies — explored with interactive flow diagrams, SigV4 validator, and deployment proof.</p>
+          <div class="tags"><span class="tag">AWS</span><span class="tag">SQS · DynamoDB</span><span class="tag">Idempotency</span><span class="tag">S3 SigV4</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/AWS-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/AWS-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="cloud devops">
+          <span class="kind">Cloud · GCP (Live Always-Free Backend)</span>
+          <h3>GCP Apps Collection — Cloud Run, Cloud Functions &amp; Terraform</h3>
+          <p>Event-driven Cloud Functions (Firestore + Pub/Sub + Cloud Tasks) and a 3-service Cloud Run Terraform stack provisioned in <span class="mono">us-central1</span> with scale-to-zero cost control and a live API playground.</p>
+          <div class="tags"><span class="tag">GCP</span><span class="tag">Cloud Run</span><span class="tag">Terraform</span><span class="tag">Pub/Sub</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/GCP-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/GCP-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
         </article>
 
         <article class="card reveal" data-cat="backend">
-          <span class="kind">Backend · Python</span>
-          <h3>FastAPI in production — rate limiting &amp; more</h3>
-          <p>A growing collection of runnable FastAPI patterns, including per-client rate limiting to protect APIs from abuse — the unglamorous details that separate a demo from a service you can charge for.</p>
-          <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Rate limiting</span><span class="tag">REST</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/Python-Apps-Collection" target="_blank" rel="noopener">View Python Apps Collection on GitHub ↗</a></div>
+          <span class="kind">Backend · Python &amp; FastAPI</span>
+          <h3>Python Apps Collection — FastAPI, Clean Arch &amp; Banking EDA</h3>
+          <p>40 runnable Python modules spanning FastAPI rate-limiting, JWT RBAC, Redis caching, Clean Architecture, and a 3,000-client Banking Analytics dashboard — backed by an interactive Cloud Run FastAPI gateway &amp; sandbox.</p>
+          <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Clean Architecture</span><span class="tag">REST</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/Python-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Python-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
         </article>
 
         <article class="card reveal" data-cat="backend">
           <span class="kind">Backend · Node.js</span>
-          <h3>Safe error responses — Node.js best practice</h3>
-          <p>Error-handling patterns for Node services that return consistent, safe API errors — no stack traces or internal details leaked to clients, and enough structure for the frontend to actually handle failures gracefully.</p>
-          <div class="tags"><span class="tag">Node.js</span><span class="tag">Error handling</span><span class="tag">API design</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/NodeJS-Apps-Collection" target="_blank" rel="noopener">View NodeJS Apps Collection on GitHub ↗</a></div>
+          <h3>NodeJS Apps Collection — Express APIs &amp; Production Patterns</h3>
+          <p>Booking, Inventory, and Task REST services alongside safe error responses and request hardening — backed by a zero-dependency GCP Cloud Run gateway &amp; full browser sandbox.</p>
+          <div class="tags"><span class="tag">Node.js</span><span class="tag">REST APIs</span><span class="tag">Error handling</span><span class="tag">Cloud Run</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/NodeJS-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/NodeJS-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
         </article>
 
         <article class="card reveal" data-cat="devops">
-          <span class="kind">DevOps · Docker</span>
-          <h3>Docker multi-stage builds</h3>
-          <p>Practical multi-stage Dockerfiles that ship small, production-ready images — build tooling stays in the build stage, and only the runtime reaches production. Part of a broader DevOps practice collection.</p>
-          <div class="tags"><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Containers</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/Devops-Apps-Collection" target="_blank" rel="noopener">View DevOps Apps Collection on GitHub ↗</a></div>
+          <span class="kind">DevOps · Docker, CI/CD &amp; Terraform</span>
+          <h3>DevOps Apps Collection — DevSecOps &amp; Multi-Stage Docker</h3>
+          <p>13-part measured multi-stage Docker progression, Compose stacks, GitHub Actions + Trivy + SBOM + ArgoCD pipelines, Terraform Cloud Run IaC on GCP, and an interactive CI/CD pipeline simulator.</p>
+          <div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Trivy · SBOM</span><span class="tag">Terraform</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/Devops-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Devops-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="frontend">
+          <span class="kind">Frontend · React &amp; State</span>
+          <h3>React Apps Collection — Live Daily UI &amp; Full-Stack Apps</h3>
+          <p>Interactive React showcase hub covering Salon Booking, Shop Catalogue, Cafe Order Board, Debounced Search, CMS Admin, S3 Uploader, and Product Store with automatic Sandbox fallback or live Cloud Run API.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Zustand</span><span class="tag">Frontend</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/React-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/React-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+          </div>
         </article>
 
         <article class="card reveal" data-cat="ai backend">
@@ -738,30 +783,24 @@
           <h3>Architecture &amp; AI notes — background reading</h3>
           <p>Supporting notes on RAG evaluation, architecture, security and cloud design that sit behind the builds above. Useful context if you want the thinking — the case builds and runnable projects are the work itself.</p>
           <div class="tags"><span class="tag">Architecture</span><span class="tag">AI systems</span><span class="tag">Security</span><span class="tag">Cloud</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/AI-FullStack-Web-Platform-Knowledge-Notes" target="_blank" rel="noopener">View Knowledge Notes on GitHub ↗</a></div>
-        </article>
-
-        <article class="card reveal" data-cat="ai">
-          <span class="kind">Frontend · React</span>
-          <h3>React Apps Collection</h3>
-          <p>React and TypeScript practice builds — component patterns, state and data fetching — the frontend half of the full-stack work, kept public so clients can judge the code quality themselves.</p>
-          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Frontend</span></div>
-          <div class="card-link"><a href="https://github.com/Allen5288/React-Apps-Collection" target="_blank" rel="noopener">View React Apps Collection on GitHub ↗</a></div>
+          <div class="card-link">
+            <a href="https://github.com/Allen5288/AI-FullStack-Web-Platform-Knowledge-Notes" target="_blank" rel="noopener">View Knowledge Notes on GitHub ↗</a>
+          </div>
         </article>
       </div>
 
       <div class="oss reveal">
         <div>
-          <h3>Open-source contributor — React</h3>
+          <h3>Open-source contributor — React &amp; Azure Functions</h3>
           <p>
-            I have an open pull request in <span class="mono">facebook/react</span> —
-            <span class="mono">PR #38332</span>, “Warn and treat <span class="mono">credentialless=""</span> as true” —
-            fixing how React handles an empty boolean attribute on iframes, with tests updated across
-            ReactDOMAttribute, DOMPropertyOperations and server-integration suites. I’ve signed Meta’s
-            contributor licence agreement, so my code can be accepted into Meta open-source projects.
+            Active pull requests in <span class="mono">facebook/react</span> (<a href="https://github.com/react/react/pull/38332" target="_blank" rel="noopener">#38332</a> <span class="mono">credentialless=""</span>,
+            <a href="https://github.com/react/react/pull/38406" target="_blank" rel="noopener">#38406</a> hook deps comparison,
+            <a href="https://github.com/react/react/pull/38407" target="_blank" rel="noopener">#38407</a> Flight null-prototype guard — Meta CLA signed) and
+            <span class="mono">Azure/azure-functions-python-worker</span> (<a href="https://github.com/Azure/azure-functions-python-worker/pull/1955" target="_blank" rel="noopener">#1955</a> cookie attributes,
+            <a href="https://github.com/Azure/azure-functions-python-worker/pull/1956" target="_blank" rel="noopener">#1956</a> orphaned namespace cleanup).
           </p>
         </div>
-        <a class="btn btn-ghost" href="https://github.com/react/react/pull/38332" target="_blank" rel="noopener">Read the PR ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/react/react/pull/38332" target="_blank" rel="noopener">Inspect React PR ↗</a>
       </div>
     </div>
   </section>
@@ -819,7 +858,7 @@
         </div>
         <div class="stack-group">
           <h3>Cloud &amp; DevOps</h3>
-          <div class="tags" style="margin-top:0"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Azure Functions</span><span class="tag">Cosmos DB</span><span class="tag">Service Bus</span><span class="tag">Docker</span></div>
+          <div class="tags" style="margin-top:0"><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">GCP</span><span class="tag">Cloud Run</span><span class="tag">Azure Functions</span><span class="tag">Terraform</span><span class="tag">Docker</span></div>
         </div>
       </div>
 
