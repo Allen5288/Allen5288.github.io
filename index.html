@@ -372,9 +372,12 @@
     .brief{padding:20px}
     .contact-row .btn{padding:8px 10px}
   }
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none}
+  .skip-link:focus{left:0}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to main content</a>
 
 <header class="topbar">
   <div class="wrap topbar-in">
@@ -740,7 +743,7 @@
         <article class="card reveal" data-cat="backend">
           <span class="kind">Backend · Python &amp; FastAPI</span>
           <h3>Python Apps Collection — FastAPI, Clean Arch &amp; Banking EDA</h3>
-          <p>40 runnable Python modules spanning FastAPI rate-limiting, JWT RBAC, Redis caching, Clean Architecture, and a 3,000-client Banking Analytics dashboard — backed by an interactive Cloud Run FastAPI gateway &amp; sandbox.</p>
+          <p>60 runnable FastAPI guide modules (00–61) spanning rate-limiting, JWT RBAC, Redis caching, Clean Architecture, and a 3,000-client Banking Analytics dashboard — backed by an interactive Cloud Run FastAPI gateway &amp; sandbox.</p>
           <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Clean Architecture</span><span class="tag">REST</span></div>
           <div class="card-link">
             <a class="showcase-cta" href="https://allen5288.github.io/Python-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
@@ -762,11 +765,22 @@
         <article class="card reveal" data-cat="devops">
           <span class="kind">DevOps · Docker, CI/CD &amp; Terraform</span>
           <h3>DevOps Apps Collection — DevSecOps &amp; Multi-Stage Docker</h3>
-          <p>13-part measured multi-stage Docker progression, Compose stacks, GitHub Actions + Trivy + SBOM + ArgoCD pipelines, Terraform Cloud Run IaC on GCP, and an interactive CI/CD pipeline simulator.</p>
+          <p>Multi-stage Docker progression (through Part 32), Compose stacks, GitHub Actions + Trivy + SBOM + ArgoCD pipelines, Terraform Cloud Run IaC on GCP, and an interactive CI/CD pipeline simulator.</p>
           <div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Trivy · SBOM</span><span class="tag">Terraform</span></div>
           <div class="card-link">
             <a class="showcase-cta" href="https://allen5288.github.io/Devops-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
             <a class="gh-cta" href="https://github.com/Allen5288/Devops-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="cloud ai">
+          <span class="kind">Edge · Industrial Energy &amp; IoT</span>
+          <h3>Industrial Energy &amp; IoT Apps Collection — DER, Modbus &amp; IEC 62443</h3>
+          <p>Industrial energy gateway projects covering DER dynamic operating envelopes, battery arbitrage optimization, Modbus/SunSpec safety checks, Purdue firewall policy checks, and a guardrailed AI assistant gateway.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Modbus · DER</span><span class="tag">Terraform</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/Industrial-Energy-IOT-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Industrial-Energy-IOT-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
