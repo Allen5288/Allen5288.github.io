@@ -5,11 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="Allen Xie — Senior Full-Stack & AI Engineer in Sydney. Business websites, full-stack web apps and dashboards, cloud backends on AWS & Azure, AI chatbots & RAG systems, and automation. Concept client builds and real open-source work." />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
 <link rel="icon" href="data:," />
 <title>Allen Xie — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" /></noscript>
 <style>
   :root{
     --bg:#ffffff;
@@ -369,9 +372,12 @@
     .brief{padding:20px}
     .contact-row .btn{padding:8px 10px}
   }
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:0 0 8px 0;font-weight:600;text-decoration:none}
+  .skip-link:focus{left:0}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to main content</a>
 
 <header class="topbar">
   <div class="wrap topbar-in">
@@ -409,7 +415,7 @@
         <div class="hero-cta">
           <a class="btn btn-solid" href="#hire">Start a project</a>
           <a class="btn btn-ghost" href="#work">See the work</a>
-          <a class="btn btn-ghost" href="https://github.com/Allen5288" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Allen5288" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
         <div class="hero-facts">
           <span><b>Based in</b> Sydney, Australia</span>
@@ -696,8 +702,8 @@
           <p>Interactive retrieval-augmented assistants (Medical, Physio Clinic, Sydney Real Estate, and Cafe Allergy-Safe Menu RAG), golden-set evaluation metrics, CrewAI agent orchestration, and Azure Speech workflows.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Evaluation</span><span class="tag">CrewAI</span><span class="tag">Azure + AWS</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/AI-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/AI-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/AI-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/AI-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
@@ -707,8 +713,8 @@
           <p>Event-driven Azure Functions in Python backed by Cosmos DB, Service Bus queues, Blob image thumbnails, and Sydney clinic ACS SMS reminders — visualised with live cloud architecture &amp; Client-side canvas/SMS simulators.</p>
           <div class="tags"><span class="tag">Azure Functions</span><span class="tag">Python</span><span class="tag">Cosmos DB</span><span class="tag">Service Bus</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/Azure-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/Azure-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/Azure-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Azure-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
@@ -718,8 +724,8 @@
           <p>Serverless AWS async registration (API Gateway → SQS → Lambda → DynamoDB + SNS + DLQ) and presigned S3 image upload policies — explored with interactive flow diagrams, SigV4 validator, and deployment proof.</p>
           <div class="tags"><span class="tag">AWS</span><span class="tag">SQS · DynamoDB</span><span class="tag">Idempotency</span><span class="tag">S3 SigV4</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/AWS-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/AWS-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/AWS-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/AWS-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
@@ -729,19 +735,19 @@
           <p>Event-driven Cloud Functions (Firestore + Pub/Sub + Cloud Tasks) and a 3-service Cloud Run Terraform stack provisioned in <span class="mono">us-central1</span> with scale-to-zero cost control and a live API playground.</p>
           <div class="tags"><span class="tag">GCP</span><span class="tag">Cloud Run</span><span class="tag">Terraform</span><span class="tag">Pub/Sub</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/GCP-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/GCP-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/GCP-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/GCP-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
         <article class="card reveal" data-cat="backend">
           <span class="kind">Backend · Python &amp; FastAPI</span>
           <h3>Python Apps Collection — FastAPI, Clean Arch &amp; Banking EDA</h3>
-          <p>40 runnable Python modules spanning FastAPI rate-limiting, JWT RBAC, Redis caching, Clean Architecture, and a 3,000-client Banking Analytics dashboard — backed by an interactive Cloud Run FastAPI gateway &amp; sandbox.</p>
+          <p>60 runnable FastAPI guide modules (00–61) spanning rate-limiting, JWT RBAC, Redis caching, Clean Architecture, and a 3,000-client Banking Analytics dashboard — backed by an interactive Cloud Run FastAPI gateway &amp; sandbox.</p>
           <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Clean Architecture</span><span class="tag">REST</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/Python-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/Python-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/Python-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Python-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
@@ -751,19 +757,30 @@
           <p>Booking, Inventory, and Task REST services alongside safe error responses and request hardening — backed by a zero-dependency GCP Cloud Run gateway &amp; full browser sandbox.</p>
           <div class="tags"><span class="tag">Node.js</span><span class="tag">REST APIs</span><span class="tag">Error handling</span><span class="tag">Cloud Run</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/NodeJS-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/NodeJS-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/NodeJS-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/NodeJS-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
         <article class="card reveal" data-cat="devops">
           <span class="kind">DevOps · Docker, CI/CD &amp; Terraform</span>
           <h3>DevOps Apps Collection — DevSecOps &amp; Multi-Stage Docker</h3>
-          <p>13-part measured multi-stage Docker progression, Compose stacks, GitHub Actions + Trivy + SBOM + ArgoCD pipelines, Terraform Cloud Run IaC on GCP, and an interactive CI/CD pipeline simulator.</p>
+          <p>Multi-stage Docker progression (through Part 32), Compose stacks, GitHub Actions + Trivy + SBOM + ArgoCD pipelines, Terraform Cloud Run IaC on GCP, and an interactive CI/CD pipeline simulator.</p>
           <div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Trivy · SBOM</span><span class="tag">Terraform</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/Devops-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/Devops-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/Devops-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Devops-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="cloud ai">
+          <span class="kind">Edge · Industrial Energy &amp; IoT</span>
+          <h3>Industrial Energy &amp; IoT Apps Collection — DER, Modbus &amp; IEC 62443</h3>
+          <p>Industrial energy gateway projects covering DER dynamic operating envelopes, battery arbitrage optimization, Modbus/SunSpec safety checks, Purdue firewall policy checks, and a guardrailed AI assistant gateway.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Modbus · DER</span><span class="tag">Terraform</span></div>
+          <div class="card-link">
+            <a class="showcase-cta" href="https://allen5288.github.io/Industrial-Energy-IOT-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/Industrial-Energy-IOT-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
@@ -773,8 +790,8 @@
           <p>Interactive React showcase hub covering Salon Booking, Shop Catalogue, Cafe Order Board, Debounced Search, CMS Admin, S3 Uploader, and Product Store with automatic Sandbox fallback or live Cloud Run API.</p>
           <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Zustand</span><span class="tag">Frontend</span></div>
           <div class="card-link">
-            <a class="showcase-cta" href="https://allen5288.github.io/React-Apps-Collection/" target="_blank" rel="noopener">Live showcase →</a>
-            <a class="gh-cta" href="https://github.com/Allen5288/React-Apps-Collection" target="_blank" rel="noopener">GitHub code ↗</a>
+            <a class="showcase-cta" href="https://allen5288.github.io/React-Apps-Collection/" target="_blank" rel="noopener noreferrer">Live showcase →</a>
+            <a class="gh-cta" href="https://github.com/Allen5288/React-Apps-Collection" target="_blank" rel="noopener noreferrer">GitHub code ↗</a>
           </div>
         </article>
 
@@ -784,7 +801,7 @@
           <p>Supporting notes on RAG evaluation, architecture, security and cloud design that sit behind the builds above. Useful context if you want the thinking — the case builds and runnable projects are the work itself.</p>
           <div class="tags"><span class="tag">Architecture</span><span class="tag">AI systems</span><span class="tag">Security</span><span class="tag">Cloud</span></div>
           <div class="card-link">
-            <a href="https://github.com/Allen5288/AI-FullStack-Web-Platform-Knowledge-Notes" target="_blank" rel="noopener">View Knowledge Notes on GitHub ↗</a>
+            <a href="https://github.com/Allen5288/AI-FullStack-Web-Platform-Knowledge-Notes" target="_blank" rel="noopener noreferrer">View Knowledge Notes on GitHub ↗</a>
           </div>
         </article>
       </div>
@@ -793,14 +810,14 @@
         <div>
           <h3>Open-source contributor — React &amp; Azure Functions</h3>
           <p>
-            Active pull requests in <span class="mono">facebook/react</span> (<a href="https://github.com/react/react/pull/38332" target="_blank" rel="noopener">#38332</a> <span class="mono">credentialless=""</span>,
-            <a href="https://github.com/react/react/pull/38406" target="_blank" rel="noopener">#38406</a> hook deps comparison,
-            <a href="https://github.com/react/react/pull/38407" target="_blank" rel="noopener">#38407</a> Flight null-prototype guard — Meta CLA signed) and
-            <span class="mono">Azure/azure-functions-python-worker</span> (<a href="https://github.com/Azure/azure-functions-python-worker/pull/1955" target="_blank" rel="noopener">#1955</a> cookie attributes,
-            <a href="https://github.com/Azure/azure-functions-python-worker/pull/1956" target="_blank" rel="noopener">#1956</a> orphaned namespace cleanup).
+            Active pull requests in <span class="mono">facebook/react</span> (<a href="https://github.com/react/react/pull/38332" target="_blank" rel="noopener noreferrer">#38332</a> <span class="mono">credentialless=""</span>,
+            <a href="https://github.com/react/react/pull/38406" target="_blank" rel="noopener noreferrer">#38406</a> hook deps comparison,
+            <a href="https://github.com/react/react/pull/38407" target="_blank" rel="noopener noreferrer">#38407</a> Flight null-prototype guard — Meta CLA signed) and
+            <span class="mono">Azure/azure-functions-python-worker</span> (<a href="https://github.com/Azure/azure-functions-python-worker/pull/1955" target="_blank" rel="noopener noreferrer">#1955</a> cookie attributes,
+            <a href="https://github.com/Azure/azure-functions-python-worker/pull/1956" target="_blank" rel="noopener noreferrer">#1956</a> orphaned namespace cleanup).
           </p>
         </div>
-        <a class="btn btn-ghost" href="https://github.com/react/react/pull/38332" target="_blank" rel="noopener">Inspect React PR ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/react/react/pull/38332" target="_blank" rel="noopener noreferrer">Inspect React PR ↗</a>
       </div>
     </div>
   </section>
@@ -874,7 +891,7 @@
           <li><span>Location</span><span>Sydney, NSW, Australia</span></li>
           <li><span>Availability</span><span>Freelance projects — enquire below</span></li>
           <li><span>Languages</span><span>English · 中文 (Mandarin)</span></li>
-          <li><span>GitHub</span><span><a href="https://github.com/Allen5288" target="_blank" rel="noopener">github.com/Allen5288 ↗</a></span></li>
+          <li><span>GitHub</span><span><a href="https://github.com/Allen5288" target="_blank" rel="noopener noreferrer">github.com/Allen5288 ↗</a></span></li>
         </ul>
       </div>
     </div>
@@ -895,7 +912,7 @@
           <div class="contact-row">
             <span class="lbl">GitHub</span>
             <span class="val">github.com/Allen5288</span>
-            <a class="btn btn-ghost btn-sm" href="https://github.com/Allen5288" target="_blank" rel="noopener">Open ↗</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/Allen5288" target="_blank" rel="noopener noreferrer">Open ↗</a>
           </div>
         </div>
         <p class="hire-note">I reply to project enquiries within one business day. Quotes are fixed-scope and in writing — no hourly meter running while we talk.</p>
@@ -1008,7 +1025,7 @@
       <a href="#cases">Case builds</a>
       <a href="#work">Work</a>
       <a href="#hire">Hire me</a>
-      <a href="https://github.com/Allen5288" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://github.com/Allen5288" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
   </div>
 </footer>
